@@ -16,7 +16,7 @@ I bridge **business strategy, financial rigor, and modern AI tools**—turning r
 
 | Project | Domain | What It Solves | Stack |
 | :--- | :--- | :--- | :--- |
-| **[FinGuard AI](./finguard-ai-openbanking)** | Fintech & Anti-Fraud | Open Banking & Virtual IBAN transaction risk scoring + PSD2/AML AI triage reports | Google AI Studio, Gemini API, JS/React |
+| **[FinGuard AI]((https://github.com/amircodes-hi/finguard-ai-openbanking))** | Fintech & Anti-Fraud | Open Banking & Virtual IBAN transaction risk scoring + PSD2/AML AI triage reports | Google AI Studio, Gemini API, JS/React |
 | **[RailPulse PMO](./railpulse-pmo-copilot)** | PMO & Infrastructure | Earned Value Management (CPI/SPI/EAC), consultant utilization & AI risk briefs | Google AI Studio, Gemini API, EVM Logic |
 | **[EuroConsult Growth Pack](./euroconsult-growth-pack)** | B2B Strategy & Consulting | Executive European consulting case study + interactive B2B day-rate & P&L simulator | Consulting Frameworks, AI Studio, Excel |
 
