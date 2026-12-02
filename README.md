@@ -19,7 +19,7 @@ I act as an analytical bridge between **business strategy, financial rigor, and 
 | **[FinGuard AI](https://github.com/amircodes-hi/finguard-ai-openbanking)** · [Live Demo](https://finguard-ai-openbanking.vercel.app) | Fintech & Compliance | Open Banking & Virtual IBAN deterministic risk scoring (0–100) + bilingual (EN/IT) Gemini AI triage briefs | Google AI Studio, Gemini API, React, PSD2/AML Rules |
 | **[Fintech Unit-Economics Model](https://github.com/amircodes-hi/fintech-unit-economics-model)** | Financial Modeling | Payment-rail margin proof (Stripe EEA/Global vs. 26%–30% App Store IAP), €5 price floor & 36M forecast | Formula-Driven Excel (4 Tabs), 2D Sensitivity Matrices |
 | **[RailPulse PMO](https://github.com/amircodes-hi/railpulse-pmo-copilot)** · [Live Demo](https://railpulse-pmo-copilot.vercel.app) | PMO & Consulting | Earned Value Management (CPI/SPI/EAC), margin recovery simulator & EN/IT AI risk briefs | Google AI Studio, Gemini API, React, EVM |
-| **[EuroConsult Growth Pack](https://github.com/amircodes-hi/euroconsult-growth-pack)** | Consulting & Strategy | Minto Pyramid Principle case study scaling an Italian engineering/AI consulting BU (15 → 45 FTE, €6.44M rev) | SCQA, MECE Issue Tree, 3-Year BU P&L, PDF & Markdown |
+| **[EuroConsult Growth Pack](https://github.com/amircodes-hi/euroconsult-growth-pack)** · [Live Simulator](https://euroconsult-bu-simulator.vercel.app) | Consulting & Strategy | Minto Pyramid Principle case study scaling an Italian engineering/AI consulting BU (15 → 45 FTE, €6.44M rev) | SCQA, MECE Issue Tree, 3-Year BU P&L, PDF & Markdown |
 
 ---
 
