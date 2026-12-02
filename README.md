@@ -1,28 +1,29 @@
 # Hi, I'm Amir Hesam Inanloo 👋
 
-**Business Administration Student (Parthenope, Naples) · Startup Co-Founder (Refluenz) · Applied AI, Fintech & PMO Builder**
+**Business Administration Student (University of Naples Parthenope) · Co-Founder & CEO @ Refluenz · Applied AI, Fintech, Consulting & Digital Growth Builder**
 
-I bridge **business strategy, financial rigor, and modern AI tools**—turning real corporate pain points (Fintech fraud triage, infrastructure PMO risk control, and B2B consulting margin modeling) into working, interactive prototypes.
+I act as an analytical bridge between **business strategy, financial rigor, and modern AI tools**—turning real corporate challenges (Open Banking anti-fraud compliance, payment-rail unit economics, consulting BU margin scaling, and project control) into auditable models and live interactive prototypes.
 
-- 🎓 3rd-Year B.Sc. Business Administration @ University of Naples Parthenope (GPA 26/30)
-- 🚀 Co-Founder & CEO @ [Refluenz](https://refluenz.com) (Stripe Connect/Tax economics, AWS AI moderation, Agile PMO)
-- 💼 Open to Internships in **Fintech Business Analysis, AI Process Support, Junior PMO, or Junior Business Management** (Naples / Rome / Milan / Hybrid)
-- 🌍 Languages: English (C1+ / IELTS 8.0) · Italian (A2/B1) · Persian (Native)
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/amirhesaminanloo/) | amirhesam_inanloo@yahoo.com
+- 🎓 **Education:** 3rd-Year B.Sc. Business Administration @ University of Naples Parthenope (GPA 26/30)
+- 🚀 **Venture Building:** Co-Founder & CEO @ [Refluenz](https://refluenz.com) (Stripe Connect/Tax unit economics, AWS AI moderation, Agile Kanban PMO, N=82 market validation)
+- 💼 **Open to:** Curricular / Extracurricular Internships (Business, Management, Fintech, Consulting, PMO, Marketing/Digital) & Junior Digital Marketing roles (Naples · Rome · Milan · Remote/Hybrid)
+- 🌍 **Languages:** English (C1+ / IELTS 8.0) · Italian (A2/B1) · Persian (Native)
+- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/amirhesaminanloo/) | `amirhesam_inanloo@yahoo.com`
 
 ---
 
 ## Featured Portfolio Projects
 
-| Project | Domain | What It Solves | Stack |
+| Project | Domain | What It Solves | Stack / Deliverable |
 | :--- | :--- | :--- | :--- |
-| **[FinGuard AI](https://github.com/amircodes-hi/finguard-ai-openbanking)** | Fintech & Anti-Fraud | Open Banking & Virtual IBAN transaction risk scoring + PSD2/AML AI triage reports | Google AI Studio, Gemini API, JS/React |
-| **[RailPulse PMO](./railpulse-pmo-copilot)** | PMO & Infrastructure | Earned Value Management (CPI/SPI/EAC), consultant utilization & AI risk briefs | Google AI Studio, Gemini API, EVM Logic |
-| **[EuroConsult Growth Pack](./euroconsult-growth-pack)** | B2B Strategy & Consulting | Executive European consulting case study + interactive B2B day-rate & P&L simulator | Consulting Frameworks, AI Studio, Excel |
+| **[FinGuard AI](https://github.com/amircodes-hi/finguard-ai-openbanking)** · [Live Demo](https://finguard-ai-openbanking.vercel.app) | Fintech & Compliance | Open Banking & Virtual IBAN deterministic risk scoring (0–100) + bilingual (EN/IT) Gemini AI triage briefs | Google AI Studio, Gemini API, React, PSD2/AML Rules |
+| **[Fintech Unit-Economics Model](https://github.com/amircodes-hi/fintech-unit-economics-model)** | Financial Modeling | Payment-rail margin proof (Stripe EEA/Global vs. 26%–30% App Store IAP), €5 price floor & 36M forecast | Formula-Driven Excel (4 Tabs), 2D Sensitivity Matrices |
+| **[EuroConsult Growth Pack](https://github.com/amircodes-hi/euroconsult-growth-pack)** | Consulting & Strategy | Minto Pyramid Principle case study scaling an Italian engineering/AI consulting BU (15 → 45 FTE, €6.44M rev) | SCQA, MECE Issue Tree, 3-Year BU P&L, PDF & Markdown |
 
 ---
 
 ## Core Toolkit
-- **Strategy & Finance:** Financial Modeling, Unit Economics, P&L / Margin Analysis, TAM/SAM/SOM, EVM (CPI/SPI/EAC)
-- **PMO & Delivery:** Agile Kanban (Trello, Notion), Backlog Prioritization, Requirements Analysis, KPI Dashboards
-- **Data & AI:** Google AI Studio, Gemini API, Python, Advanced Excel, Google Analytics 4 (GA4), SPSS
+- **Finance, Strategy & Consulting:** Financial Modeling, Unit Economics, P&L / Margin Sensitivity, TAM/SAM/SOM, Porter/PESTEL/STP, B2B Stakeholder Mapping
+- **PMO & Operations:** Agile / Kanban (Trello, Notion), Backlog Prioritization, EVM (CPI/SPI/EAC), KPI Governance, SOP & Team Scaling
+- **Marketing & Analytics:** Google Analytics 4 (Certified), Meta Ads Manager, Google Ads Manager, Funnel/CRO, SPSS, Short-Form Video Strategy
+- **Data & Applied AI:** Google AI Studio, Gemini API, Python, Advanced Excel, LLM Workflow Prototyping
