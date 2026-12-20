@@ -21,6 +21,7 @@ I act as an analytical bridge between **business strategy, financial rigor, and 
 | **[EuroConsult Growth Pack](https://github.com/amircodes-hi/euroconsult-growth-pack)** · [Live Simulator](https://euroconsult-bu-simulator.vercel.app) | Consulting & Strategy | Minto Pyramid Principle case study scaling an Italian engineering/AI BU (15 → 45 FTE, €6.44M rev) + live P&L simulator | SCQA, MECE, 3-Year BU P&L, React Simulator |
 | **[GrowthPulse AI](https://github.com/amircodes-hi/growthpulse-ai-marketing)** · [Live Demo](https://growthpulse-ai-marketing.vercel.app) | Digital Marketing | Multi-channel funnel diagnostics (CAC/ROAS/LTV:CAC), €15K budget simulator & EN/IT AI creative briefs | Google AI Studio, Gemini API, React, Performance KPIs |
 | **[Fintech Unit-Economics Model](https://github.com/amircodes-hi/fintech-unit-economics-model)** | Financial Modeling | Payment-rail margin proof (Stripe EEA/Global vs. 26%–30% App Store IAP), €5 price floor & 36M forecast | Formula-Driven Excel (4 Tabs), 2D Sensitivity Matrices |
+| **[Brand Growth & CRO Tear-Downs](https://github.com/amircodes-hi/brand-growth-cro-audits)** | Growth & CRO Audits | Live Dec 2026 Meta Ad Library, mobile CRO, EN/IT Reels & €5K test-plan audits for Scalapay & On Running (Italy) | Performance Marketing, CRO, GA4 UTMs, PDFs |
 
 ---
 
